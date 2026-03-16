@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+}
+
+/* Navigation Bar */
+.rib {
+    background-color: black;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+
+.rib a {
+    color: white;
+    text-decoration: none;
+    margin-right: 40px;
+    font-weight: bold;
+}
+
+.rib a:hover {
+    color: yellow;
+}
+
+/* Welcome Line */
+.welcome-line {
+    
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 12px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Slider */
+.slider-container {
+    width: 80%;
+    height: 400px;
+    margin: 40px auto;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray;
+}
+
+.slider {
+    display: flex;
+    width: calc(800px * 8);
+    animation: slide 32s infinite;
+}
+
+.slider img {
+    width: 800px;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Animation */
+@keyframes slide {
+    0% { transform: translateX(0); }
+    12.5% { transform: translateX(-800px); }
+    25% { transform: translateX(-1600px); }
+    37.5% { transform: translateX(-2400px); }
+    50% { transform: translateX(-3200px); }
+    62.5% { transform: translateX(-4000px); }
+    75% { transform: translateX(-4800px); }
+    87.5% { transform: translateX(-5600px); }
+    100% { transform: translateX(0); }
+}
+.box{
+    padding:40px;
+}
+
+
+.feature-box {
+    width: 250px;            
+    text-align: center;       
+    padding: 15px;
+    border: 1px solid #5d5d5d; 
+    border-radius: 8px;     
+    background-color: #000000;
+    display: inline-block;    
+    vertical-align: top;      
+    margin: 10px;
+    margin-right: 75px;           
+}
+
+.feature-box img {
+    width: 100px;            
+    height: 100px;
+    object-fit: cover;       
+    display: block;           
+    margin: 0 auto 10px auto; 
+}
+
+.feature-box h4 {
+    margin: 0 0 10px 0;       
+    font-size: 18px;
+}
+
+.feature-box p {
+    margin: 0;
+    font-size: 14px;
+    color: #555;
+}
+.feature-box:hover{
+    cursor: pointer;
+}
+.h4{
+    color: white;
+}

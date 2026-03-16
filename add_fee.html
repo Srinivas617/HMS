@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Fee</title>
+</head>
+<div class="box1">
+    <h2 style="color: aqua;">Add & Reduce Student Fee </h2>
+    </div>
+<body>
+    <div class="box2">
+<div class="box">
+<h2 style="color: white; margin-left: 10px;">Add Student Fee</h2>
+
+<form action="add_fee.php" method="post">
+
+<h4 style="color: white; margin-left: 20px;">Student ID:</h4> <input type="text" placeholder="Student Id"name="sid" class="f" required><br><br>
+
+<h4 style="color: white; margin-left: 20px;">Total Fee:</h4> <input type="number" placeholder="Add Fee" name="fee" class="f" ><br><br>
+<h4 style="color: white; margin-left: 20px;">Reduce Fee By:</h4> <input type="number" placeholder="Reduce Fee" name="reduction" value="0" class="f"><br><br>
+
+<button type="submit" class="add">Add Fee</button>
+
+</form>
+</div>
+<style>
+    body{
+        background-color: black;
+    }
+    .box2{
+        background-color: rgb(0, 0, 0);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .box1{
+    padding:40px;
+}
+    .box{
+        
+        border:solid;
+        border-radius: 0.5px;
+        border-color: rgb(61, 61, 61);
+        width: 350px;
+        height: 450px;
+    }
+    .f{
+    width:250px;
+    height:30px;
+    margin-left:50px;
+    color:black;
+    border:none;
+    border-radius:3px;
+    padding-left:5px;
+}
+    .add{
+        background-color: rgb(5, 122, 255);
+        font-weight: bold;
+        color: rgb(0, 0, 0);
+        width: 250px;
+        height:30px ;
+        margin-left:50px;
+        border: none;
+        border-radius: 2px;
+        cursor: pointer;
+    }
+    .add:hover{
+        background-color: rgb(61, 145, 235);
+    }
+    .add:active{
+        background-color: rgb(17, 0, 255);
+    }
+</style>
+</body>
+</html>

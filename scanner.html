@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>QR Scanner</title>
+
+<script src="https://unpkg.com/html5-qrcode"></script>
+
+</head>
+
+<body style="background-color: black;">
+
+<h2 style="color:aqua; padding: 20px;">Scan Student QR</h2>
+<div class="v">
+<div id="reader" style="width:400px;"></div>
+
+<p style="color:white">Result: <span id="result"></span></p>
+
+<script>
+
+let scanner;
+
+function startScanner(){
+
+scanner = new Html5QrcodeScanner(
+"reader",
+{ fps: 10, qrbox: 250 }
+);
+
+scanner.render(onScanSuccess);
+
+}
+
+function onScanSuccess(decodedText) {
+
+document.getElementById("result").innerHTML = decodedText;
+
+fetch("save_scan.php?sid=" + decodedText)
+.then(response => response.text())
+.then(data => {
+
+alert("QR Scanned Successfully ✅");
+
+});
+
+scanner.clear();
+
+setTimeout(function(){
+
+startScanner(); 
+
+},5000);
+
+}
+
+startScanner();
+
+</script>
+</div>
+<style>
+#reader button{
+    background-color: rgb(5, 122, 255);
+    font-weight: bold;
+    color: black;
+    width: 250px;
+    height: 30px;
+    border: none;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+#reader button:hover{
+    background-color: rgb(61, 145, 235);
+}
+
+#reader button:active{
+    background-color: rgb(17, 0, 255);
+}
+.v{
+    background-color:black;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+    margin:0;
+}
+
+#reader{
+    width:400px;
+}
+</style>
+</body>
+</html>

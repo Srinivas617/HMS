@@ -1,0 +1,12 @@
+body{
+    width: 100vh;
+    height: 100vh;
+    background-color:black;
+    background-repeat: no-repeat;
+    display : flex;
+    align-items: center;
+    justify-content: center;
+}   
+.box{
+    background-color: rgb(255, 255, 255,0.3);
+}

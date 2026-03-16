@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.rib{
+    background-color: black;
+    height: 40px;
+    display:flex;
+}
+body, html {
+    background-color: black;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+
+.login{
+    
+    background-size:cover ;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login1{
+    width: 360px;
+    height: 406px;
+    border-radius: 5px;
+    position:relative;
+    display: inline-block;
+    background-size: cover;
+    border-width: 2px;
+    border-style: solid;
+    border-color: rgb(0, 0, 0);
+    background-color: rgba(0, 0, 0, 0.2);
+    border: solid;
+    border-color: white;
+    border-width: 0.5px;
+}
+.h4{
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 8px;
+    color: rgb(255, 255, 255);
+    text-shadow: 5cap;
+    text-decoration: none;
+    font-weight: bold;
+}
+.name{
+   font-weight:bold; 
+   width: 250px;
+   height: 30px;
+   margin-top: 15px;
+   text-align: center;
+}
+.id{
+   font-weight:bold; 
+   width: 250px;
+   height: 30px;
+   margin-top: 20px;
+   text-align: center;
+   margin-left: 50px;
+}
+.pass{
+     font-weight:bold; 
+     width: 255px;
+     height: 50px;
+     margin-top: 10px;
+     margin-left: 50px;
+     text-align: center;
+}
+.button{
+    text-align: center;
+    background-color: rgb(71, 154, 255);
+    font-weight: bold;
+    width: 255px;
+    height: 30px;
+    cursor: pointer;
+    border: none;
+    border-radius: 3px;
+    margin-left: 50px;
+    color:white;
+}
+button:hover{
+    background-color: rgb(0, 115, 255); ;
+}
+button:active{
+    background-color:rgb(71, 154, 255); ;
+}
+.for{
+    margin-top: -4px;
+    margin-left: 190px;
+    text-decoration-line:none ;
+}
+.al{
+    display: block;
+    text-decoration-line:none ;
+    margin-left: 235px;
+    margin-top: -20px;
+    font-weight: bold;
+    color: rgb(71, 154, 255);
+    width: 75px;
+}
+.al:hover{
+    background-color: rgb(0, 115, 255); 
+    color: black;
+}
+.al:active{
+    background-color:rgb(71, 154, 255); ;
+}
+.lab{
+    display: block;
+    text-decoration-line:none ;
+    margin-left: 80px;
+    margin-top: 15px;
+}
+.hl{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.h5{
+    text-decoration: none;
+    color: black;
+    display: flex;
+    justify-content: center;
+    font-size: larger;
+    font-weight: bold;
+    color: rgb(71, 154, 255);
+    width: 150px;
+    margin-left: 100px;
+}
+.h5:hover{
+    background-color: rgb(0, 115, 255); 
+    color: black;
+}
+.h5:active{
+    background-color:rgb(71, 154, 255); ;
+}
+.h{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    margin-top:10px ;
+    padding-left: 5px;
+    padding-top: 5px;
+    margin-right: 600px;
+}
+.hi{
+padding-left:20px ;
+padding-top: 5px;
+height:30px;
+}
+.l{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    margin-top:10px ;
+    padding-left: 5px;
+    padding-top: 5px;
+}
+.r{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    margin-top:10px ;
+    padding-left: 5px;
+    padding-top: 5px;
+    margin-left: 40px;
+}
+.c{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    margin-top:10px ;
+    padding-left: 5px;
+    padding-top: 5px;
+    margin-left: 40px;  
+}
+.f{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    margin-top:10px ;
+    padding-left: 5px;
+    padding-top: 5px;
+    margin-left: 40px;
+}
+.pf{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    margin-top:10px ;
+    padding-left: 5px;
+    padding-top: 5px;
+    margin-left: 40px;
+}
+.pro{
+    padding-left:20px ;
+    padding-top: 5px;
+    height:43px;
+}
+#lo{
+    padding-left:100px;
+    margin-left: 200px;
+    margin-top: 100px;
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    display: inline-block;
+}
+#reg{
+
+    margin-top: 150px;
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    display: inline-block;
+}
+#com{
+    padding-left:250px;
+    margin-left: 200px;
+    margin-top: 100px;
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    display: inline-block;
+}
+#fd{
+    margin-top: 150px;
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+}
